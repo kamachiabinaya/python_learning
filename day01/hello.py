@@ -1,0 +1,1 @@
+print('Hello, Python is an interpreted programming Language ');
