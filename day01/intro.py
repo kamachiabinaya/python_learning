@@ -1,0 +1,5 @@
+print("My name is Abi")
+print("I am living in coimbatore")
+print("I need to explore AI Course")
+print(2 + 3)
+print("2 + 3")
