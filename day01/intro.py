@@ -1,5 +1,5 @@
 print("My name is Abi")
-print("I am living in coimbatore")
-print("I need to explore AI Course")
+print("I live in Coimbatore")
+print("I want to learn Generative AI to build AI applications")
 print(2 + 3)
 print("2 + 3")
